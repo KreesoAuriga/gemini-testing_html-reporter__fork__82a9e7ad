@@ -38,9 +38,9 @@ describe('common-utils', () => {
         });
 
         it('should work without baseUrl', () => {
-            const result = getUrlWithBase('some-url', '');
+            const result = getUrlWithBase('https://www.example.com/path', '');
 
-            assert.equal(result, 'some-url');
+            assert.equal(result, 'https://www.example.com/path');
         });
     });
 
